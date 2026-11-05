@@ -1,0 +1,12 @@
+{
+  "name": "agua-loja-estructuras",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ejemplos de estructuras de datos para distribución de agua mediante cisternas en Loja",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test"
+  },
+  "engines": {"node": ">=18"}
+}
