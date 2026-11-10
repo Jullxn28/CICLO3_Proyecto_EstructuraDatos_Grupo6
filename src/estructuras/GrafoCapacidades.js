@@ -37,6 +37,54 @@ class GrafoCapacidades {
     }
   }
 
+  // Edmonds-Karp: flujo máximo con BFS sobre la red residual.
+  calcularFlujoMaximo(fuente, sumidero) {
+    if (!this.nodos.has(fuente) || !this.nodos.has(sumidero) || fuente === sumidero) {
+      throw new Error('Fuente y sumidero deben ser nodos diferentes y existentes');
+    }
+    const residual = new Map([...this.nodos.keys()].map(id => [id, new Map()]));
+    for (const a of this.obtenerConexiones()) {
+      residual.get(a.origen).set(a.destino, (residual.get(a.origen).get(a.destino) || 0) + a.capacidadLitrosDia);
+      if (!residual.get(a.destino).has(a.origen)) residual.get(a.destino).set(a.origen, 0);
+    }
+    const caminosAumentantes = [];
+    let flujoMaximoLitrosDia = 0;
+    while (true) {
+      const padres = new Map([[fuente, null]]);
+      const cola = [fuente];
+      for (let i = 0; i < cola.length && !padres.has(sumidero); i++) {
+        const u = cola[i];
+        for (const [v, capacidad] of residual.get(u)) {
+          if (capacidad > 0 && !padres.has(v)) {
+            padres.set(v, u);
+            cola.push(v);
+          }
+        }
+      }
+      if (!padres.has(sumidero)) break;
+      let aumento = Infinity;
+      const camino = [];
+      for (let v = sumidero; v !== fuente; v = padres.get(v)) {
+        const u = padres.get(v);
+        aumento = Math.min(aumento, residual.get(u).get(v));
+        camino.unshift(v);
+      }
+      camino.unshift(fuente);
+      for (let v = sumidero; v !== fuente; v = padres.get(v)) {
+        const u = padres.get(v);
+        residual.get(u).set(v, residual.get(u).get(v) - aumento);
+        residual.get(v).set(u, (residual.get(v).get(u) || 0) + aumento);
+      }
+      flujoMaximoLitrosDia += aumento;
+      caminosAumentantes.push({ camino, litrosDia: aumento });
+    }
+    const flujosPorConexion = this.obtenerConexiones().map(a => ({
+      ...a,
+      flujoLitrosDia: a.capacidadLitrosDia - (residual.get(a.origen).get(a.destino) || 0)
+    }));
+    return { flujoMaximoLitrosDia, caminosAumentantes, flujosPorConexion };
+  }
+
   obtenerConexiones() {
     return [...this.adyacencia.values()].flatMap(lista => lista.map(a => ({ ...a })));
   }

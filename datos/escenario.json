@@ -40,57 +40,21 @@
       "origen": "F1",
       "destino": "B1",
       "capacidadLitrosDia": 4000
+    },
+    {
+      "origen": "F1",
+      "destino": "B2",
+      "capacidadLitrosDia": 3000
+    },
+    {
+      "origen": "F2",
+      "destino": "B1",
+      "capacidadLitrosDia": 500
+    },
+    {
+      "origen": "F2",
+      "destino": "B2",
+      "capacidadLitrosDia": 2500
     }
-  ],
-  "resultado": {
-    "flujoMaximoLitrosDia": 10500,
-    "caminosAumentantes": [
-      {
-        "camino": [
-          "S",
-          "F1",
-          "B1",
-          "T"
-        ],
-        "litrosDia": 5000
-      },
-      {
-        "camino": [
-          "S",
-          "F1",
-          "B2",
-          "T"
-        ],
-        "litrosDia": 5500
-      }
-    ],
-    "flujosPorConexion": [
-      {
-        "origen": "S",
-        "destino": "F1",
-        "capacidadLitrosDia": 7000,
-        "flujoLitrosDia": 7000
-      },
-      {
-        "origen": "S",
-        "destino": "F2",
-        "capacidadLitrosDia": 5000,
-        "flujoLitrosDia": 3500
-      }
-    ],
-    "flujosPorBarrio": [
-      {
-        "id": "B1",
-        "nombre": "Barrio A ",
-        "demandaLitrosDia": 4500,
-        "flujoLitrosDia": 2000
-      },
-      {
-        "id": "B2",
-        "nombre": "Barrio B ",
-        "demandaLitrosDia": 5500,
-        "flujoLitrosDia": 5500
-      }
-    ]
-  }
+  ]
 }
