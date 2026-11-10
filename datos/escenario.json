@@ -15,44 +15,44 @@
   ],
   "barrios": [
     {
-      "id": "B1",
+      "id": "Argelia",
       "nombre": "Barrio A (simulado)",
       "demandaLitrosDia": 4500
     },
     {
-      "id": "B2",
+      "id": "Sauces",
       "nombre": "Barrio B (simulado)",
       "demandaLitrosDia": 5500
     }
   ],
   "conexiones": [
     {
-      "origen": "S",
+      "origen": "punzara",
       "destino": "F1",
       "capacidadLitrosDia": 7000
     },
     {
-      "origen": "S",
+      "origen": "punzara",
       "destino": "F2",
       "capacidadLitrosDia": 5000
     },
     {
-      "origen": "F1",
+      "origen": "pucara",
       "destino": "B1",
       "capacidadLitrosDia": 4000
     },
     {
-      "origen": "F1",
+      "origen": "pucara",
       "destino": "B2",
       "capacidadLitrosDia": 3000
     },
     {
-      "origen": "F2",
+      "origen": "pucara",
       "destino": "B1",
       "capacidadLitrosDia": 500
     },
     {
-      "origen": "F2",
+      "origen": "pucara",
       "destino": "B2",
       "capacidadLitrosDia": 2500
     }
