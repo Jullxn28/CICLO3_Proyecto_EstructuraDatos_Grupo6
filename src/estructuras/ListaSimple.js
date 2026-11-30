@@ -8,6 +8,20 @@ class ListaSimple {
     this.longitud = 0;
   }
 
+    insertarInicio(dato) {
+    const nuevo = new NodoSimple(dato);
+
+    if (this.cabeza === null) {
+      this.cabeza = nuevo;
+      this.cola = nuevo;
+    } else {
+      nuevo.siguiente = this.cabeza;
+      this.cabeza = nuevo;
+    }
+
+    this.longitud++;
+  }
+  
   insertarFinal(dato) {
     const nuevo = new NodoSimple(dato);
     if (this.cabeza === null) {
