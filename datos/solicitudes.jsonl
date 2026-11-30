@@ -1,3 +1,8 @@
-{"id":"B1","nombre":"Barrio A ","demandaLitrosDia":4500}
-{"id":"B2","nombre":"Barrio B ","demandaLitrosDia":5500}
-{"id":"B3","nombre":"Barrio C ","demandaLitrosDia":3000}
+{"id": "B1", "nombre": "La Argelia", "demandaLitrosDia": 4500}
+{"id": "B2", "nombre": "Tierras Coloradas", "demandaLitrosDia": 5500}
+{"id": "B3", "nombre": "Carigán", "demandaLitrosDia": 4000}
+{"id": "B4", "nombre": "Ciudad Victoria", "demandaLitrosDia": 3500}
+{"id": "B5", "nombre": "Sauces", "demandaLitrosDia": 2500}
+{"id": "B6", "nombre": "Clodoveo", "demandaLitrosDia": 3000}
+{"id": "B7", "nombre": "Motupe", "demandaLitrosDia": 4500}
+{"id": "B8", "nombre": "La Banda", "demandaLitrosDia": 3500}

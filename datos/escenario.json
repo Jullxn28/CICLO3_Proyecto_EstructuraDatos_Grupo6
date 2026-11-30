@@ -2,59 +2,241 @@
   "cisternas": [
     {
       "placa": "LAA-101",
+      "base": "Punzara",
       "capacidadLitros": 4000,
-      "viajesMaximosDia": 2,
-      "disponible": true
+      "viajesMaximosDia": 3,
+      "disponible": true,
+      "id": "LAA-101",
+      "coords": [
+        -4.025,
+        -79.22
+      ],
+      "direccion": "Punzara (demostrativa)"
     },
     {
       "placa": "LAA-102",
+      "base": "Pucará",
       "capacidadLitros": 3000,
-      "viajesMaximosDia": 2,
-      "disponible": true
+      "viajesMaximosDia": 3,
+      "disponible": true,
+      "id": "LAA-102",
+      "coords": [
+        -4.005,
+        -79.195
+      ],
+      "direccion": "Pucará (demostrativa)"
+    },
+    {
+      "placa": "LAA-103",
+      "base": "Punzara",
+      "capacidadLitros": 4000,
+      "viajesMaximosDia": 3,
+      "disponible": true,
+      "id": "LAA-103",
+      "coords": [
+        -4.025,
+        -79.22
+      ],
+      "direccion": "Punzara (demostrativa)"
+    },
+    {
+      "placa": "LAA-104",
+      "base": "Pucará",
+      "capacidadLitros": 3000,
+      "viajesMaximosDia": 3,
+      "disponible": true,
+      "id": "LAA-104",
+      "coords": [
+        -4.005,
+        -79.195
+      ],
+      "direccion": "Pucará (demostrativa)"
     }
   ],
   "barrios": [
     {
-      "id": "Argelia",
-      "nombre": "Barrio A (simulado)",
-      "demandaLitrosDia": 4500
+      "id": "B1",
+      "nombre": "La Argelia",
+      "demandaLitrosDia": 4500,
+      "coords": [
+        -4.025,
+        -79.202
+      ]
     },
     {
-      "id": "Sauces",
-      "nombre": "Barrio B (simulado)",
-      "demandaLitrosDia": 5500
+      "id": "B2",
+      "nombre": "Tierras Coloradas",
+      "demandaLitrosDia": 5500,
+      "coords": [
+        -4.003,
+        -79.235
+      ]
+    },
+    {
+      "id": "B3",
+      "nombre": "Carigán",
+      "demandaLitrosDia": 4000,
+      "coords": [
+        -3.955,
+        -79.225
+      ]
+    },
+    {
+      "id": "B4",
+      "nombre": "Ciudad Victoria",
+      "demandaLitrosDia": 3500,
+      "coords": [
+        -3.98,
+        -79.23
+      ]
+    },
+    {
+      "id": "B5",
+      "nombre": "Sauces",
+      "demandaLitrosDia": 2500,
+      "coords": [
+        -3.97,
+        -79.21
+      ]
+    },
+    {
+      "id": "B6",
+      "nombre": "Clodoveo",
+      "demandaLitrosDia": 3000,
+      "coords": [
+        -3.985,
+        -79.215
+      ]
+    },
+    {
+      "id": "B7",
+      "nombre": "Motupe",
+      "demandaLitrosDia": 4500,
+      "coords": [
+        -3.945,
+        -79.22
+      ]
+    },
+    {
+      "id": "B8",
+      "nombre": "La Banda",
+      "demandaLitrosDia": 3500,
+      "coords": [
+        -3.96,
+        -79.205
+      ]
     }
   ],
   "conexiones": [
     {
-      "origen": "punzara",
+      "origen": "S",
       "destino": "F1",
-      "capacidadLitrosDia": 7000
+      "capacidadLitrosDia": 16000
     },
     {
-      "origen": "punzara",
+      "origen": "S",
       "destino": "F2",
-      "capacidadLitrosDia": 5000
+      "capacidadLitrosDia": 14000
     },
     {
-      "origen": "pucara",
+      "origen": "F1",
       "destino": "B1",
       "capacidadLitrosDia": 4000
     },
     {
-      "origen": "pucara",
-      "destino": "B2",
-      "capacidadLitrosDia": 3000
-    },
-    {
-      "origen": "pucara",
+      "origen": "F2",
       "destino": "B1",
       "capacidadLitrosDia": 500
     },
     {
-      "origen": "pucara",
+      "origen": "F1",
       "destino": "B2",
+      "capacidadLitrosDia": 4500
+    },
+    {
+      "origen": "F2",
+      "destino": "B2",
+      "capacidadLitrosDia": 1000
+    },
+    {
+      "origen": "F1",
+      "destino": "B3",
+      "capacidadLitrosDia": 1000
+    },
+    {
+      "origen": "F2",
+      "destino": "B3",
+      "capacidadLitrosDia": 3000
+    },
+    {
+      "origen": "F1",
+      "destino": "B4",
+      "capacidadLitrosDia": 3000
+    },
+    {
+      "origen": "F2",
+      "destino": "B4",
+      "capacidadLitrosDia": 500
+    },
+    {
+      "origen": "F1",
+      "destino": "B5",
+      "capacidadLitrosDia": 500
+    },
+    {
+      "origen": "F2",
+      "destino": "B5",
+      "capacidadLitrosDia": 2000
+    },
+    {
+      "origen": "F1",
+      "destino": "B6",
+      "capacidadLitrosDia": 1500
+    },
+    {
+      "origen": "F2",
+      "destino": "B6",
+      "capacidadLitrosDia": 1500
+    },
+    {
+      "origen": "F1",
+      "destino": "B7",
+      "capacidadLitrosDia": 1000
+    },
+    {
+      "origen": "F2",
+      "destino": "B7",
       "capacidadLitrosDia": 2500
+    },
+    {
+      "origen": "F1",
+      "destino": "B8",
+      "capacidadLitrosDia": 500
+    },
+    {
+      "origen": "F2",
+      "destino": "B8",
+      "capacidadLitrosDia": 2500
+    }
+  ],
+  "id": "base",
+  "unidad": "L/día",
+  "fuentes": [
+    {
+      "id": "F1",
+      "nombre": "Punzara",
+      "coords": [
+        -4.025,
+        -79.22
+      ]
+    },
+    {
+      "id": "F2",
+      "nombre": "Pucará",
+      "coords": [
+        -4.005,
+        -79.195
+      ]
     }
   ]
 }
