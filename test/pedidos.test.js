@@ -36,7 +36,7 @@ test('máximo tres turnos prioritarios cuando esperan pedidos normales', () => {
     assert.equal(siguiente.categoria, 'normal');
     assert.equal(siguiente.pedido.id, 5);
 
-
+});
 const ServicioPedidos = require('../src/servicios/pedidos');
 
 test('registro de pedidos y clasificación por litros', () => {
@@ -86,7 +86,4 @@ test('confirmación impide cancelar el pedido', () => {
 
     assert.equal(servicio.confirmar(pedido.id).estado, 'Confirmado');
     assert.throws(() => servicio.cancelar(pedido.id, 'cliente1'));
-});
-
-
 });

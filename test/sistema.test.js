@@ -156,3 +156,20 @@ test('A07: cisternas en mantenimiento no están disponibles', () => {
     a.equal(cisterna.estado, 'Mantenimiento');
     a.equal(cisterna.disponible, false);
 });
+
+test('A17: no asigna entregas cuando todas las cisternas están indisponibles', () => {
+    const escenario = structuredClone(base);
+
+    for (const cisterna of escenario.cisternas) {
+        cisterna.mantenimiento = true;
+    }
+
+    const s = new S(escenario);
+
+    a.deepEqual(s.planificar(), []);
+    a.equal(s.historial.aArreglo().length, 0);
+    a.ok(s.estado().solicitudes.every(
+        solicitud => solicitud.pendienteLitros >= 0
+    ));
+});
+
